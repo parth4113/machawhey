@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titan Whey | The Art of Performance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">TITAN<span class="highlight">WHEY</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Discover</a></li>
+            <li><a href="#products">Collection</a></li>
+            <li><a href="#features">Innovation</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content" id="hero-content">
+            <h1>REDEFINE YOUR<br><span class="gradient-text">POTENTIAL</span></h1>
+            <p>Experience the intersection of advanced nutrition and pure, uncompromised energy.</p>
+            <a href="#products" class="cta-button" id="shop-now-btn">Explore The Collection</a>
+        </div>
+    </header>
+
+    <section id="features" class="features-section">
+        <div class="section-title">
+            <h2>MASTER YOUR <span class="gradient-text">CRAFT</span></h2>
+        </div>
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="icon">✨</div>
+                <h3>25g Elite Isolate</h3>
+                <p>Meticulously filtered whey isolate designed for optimal muscle synthesis and recovery.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">⚡</div>
+                <h3>Rapid Absorption</h3>
+                <p>Advanced hydrolyzed peptides ensure immediate nutrient delivery when it matters most.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🌿</div>
+                <h3>Purity Guaranteed</h3>
+                <p>Zero artificial blends. Zero compromises. Just clean, effective performance fuel.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="section-title">
+            <h2>THE <span class="gradient-text">SIGNATURE</span> SERIES</h2>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/chocolate.png" alt="Titan Whey Velvet Cacao">
+                </div>
+                <div class="product-info">
+                    <h3>Velvet Cacao</h3>
+                    <p class="price">$59.99</p>
+                    <ul class="product-specs">
+                        <li>5lbs Tub</li>
+                        <li>70 Servings</li>
+                    </ul>
+                    <button class="add-to-cart" onclick="addToCart('Velvet Cacao')">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="assets/vanilla.png" alt="Titan Whey Madagascan Vanilla">
+                </div>
+                <div class="product-info">
+                    <h3>Madagascan Vanilla</h3>
+                    <p class="price">$59.99</p>
+                    <ul class="product-specs">
+                        <li>5lbs Tub</li>
+                        <li>70 Servings</li>
+                    </ul>
+                    <button class="add-to-cart" onclick="addToCart('Madagascan Vanilla')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-section">
+        <h2>TRUSTED BY VISIONARIES</h2>
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <p>"An absolute masterpiece of sports nutrition. The profound difference in my recovery is undeniable."
+                </p>
+                <span>- Alex K., Elite Athlete</span>
+            </div>
+            <div class="testimonial">
+                <p>"Finally, a protein that doesn't just work, but feels incredibly clean. A daily essential."</p>
+                <span>- Sarah J., Wellness Coach</span>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="brand">TITAN<span class="highlight">WHEY</span></div>
+            <p>Elevating human potential since 2024.</p>
+            <div class="contact-details">
+                <p><i class="fas fa-envelope"></i> <a
+                        href="mailto:parthladdhad18@gmail.com">parthladdhad18@gmail.com</a></p>
+                <p><i class="fas fa-phone"></i> <a href="tel:8329025844">+91 83290 25844</a></p>
+            </div>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+            <p class="copyright">&copy; 2024 Titan Nutrition. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="canvas-container"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="background.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
